@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite --host",
+    "dev": "vite",
     "dev:nyu": "VITE_INSTITUTION=nyu npm run dev",
     "dev:nyuad": "VITE_INSTITUTION=nyuad npm run dev",
     "dev:nyush": "VITE_INSTITUTION=nyush npm run dev",
